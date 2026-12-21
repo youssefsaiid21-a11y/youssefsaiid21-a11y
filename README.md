@@ -1,20 +1,15 @@
-# Hi, I’m Youssef
+# Hi, I'm Youssef
 
-I build projects in applied AI and full-stack software, and explore simulation-based inference.
+I like building things that save me a few steps. A lot of that ended up being emails, finding leads and figuring out which ones actually went anywhere.
 
-## Selected projects
+[Fall Review](https://github.com/youssefsaiid21-a11y/fall-review) started at home. My family wanted a heads up if someone fell, we already had Ring cameras so I started there. Getting it to tell the difference between a fall and someone making the bed was the tricky part.
 
-| Project | What to review | Current stage |
-| --- | --- | --- |
-| [KPI Tracking Dashboard](https://github.com/youssefsaiid21-a11y/kpi-tracking-dashboard) | Next.js dashboard, KPI calculations, attribution, anomaly detection and data synchronization | Development prototype · 230 tests passing |
-| [Imdath · Outlook Assistant](https://github.com/youssefsaiid21-a11y/imdath-outlook-assistant) | Outlook add-in, contextual drafting, Microsoft Graph and CRM adapters | Development prototype · 267 tests passing |
-| [NPE Reliability Research](https://github.com/youssefsaiid21-a11y/npe-reliability-research) | Experimental design and Python sample-size planner for model misspecification | Research protocol · experiments pending |
-| [Orbi · Conversational Flight Search](https://github.com/youssefsaiid21-a11y/orbi) | Natural-language flight search, accounts and sandbox booking boundaries | Development prototype |
-| [Opportunity Finder](https://github.com/youssefsaiid21-a11y/opportunity-finder) | Async search/crawl pipeline, LLM classification/scoring and Teams digest formatting | Integration prototype |
-| [Outreach Workflow System](https://github.com/youssefsaiid21-a11y/outreach-workflow-system) | FastAPI orchestration, state-machine workflows, campaigns and a dashboard | Legacy prototype · known regression failures |
+## A few other things I've worked on
 
-## Reviewing my work
+- [Imdath](https://github.com/youssefsaiid21-a11y/imdath-outlook-assistant) drafts replies in Outlook using the email thread and notes from HubSpot.
+- [KPI Tracking Dashboard](https://github.com/youssefsaiid21-a11y/kpi-tracking-dashboard) shows who reached out, who replied and what converted.
+- [Opportunity Finder](https://github.com/youssefsaiid21-a11y/opportunity-finder) searches for leads and puts the ones worth looking at in a Teams digest.
+- [Outreach Workflow System](https://github.com/youssefsaiid21-a11y/outreach-workflow-system) keeps track of campaigns and replies. It's an older project, 55 tests failed on the last recorded run.
+- [Orbi](https://github.com/youssefsaiid21-a11y/orbi) lets you describe a trip the way you'd text it to a friend. Checkout is in test mode.
 
-Each application README explains the implementation, local setup and limitations. `VALIDATION.md` records checks actually run and what remains unverified. The public applications are sanitized portfolio snapshots with fictional development configuration; operational histories are retained separately.
-
-The projects demonstrate implementation and research work at their stated stages. Live business results, completed research experiments and production readiness are not claimed.
+For my thesis I'm looking at what happens when you train a model on simulations, then change how the data is generated. Can it still work out the original parameters?
